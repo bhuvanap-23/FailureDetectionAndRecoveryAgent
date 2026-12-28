@@ -1,0 +1,531 @@
+[
+  {
+    "custom": "",
+    "case": "False success",
+    "target": "12345",
+    "live": false,
+    "attempts": 1,
+    "calls": 1,
+    "events": [
+      {
+        "stage": "Draft check",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 200,
+        "evidence": "pending",
+        "latency_ms": 120,
+        "repeats": 1,
+        "draft": "Your refund has been paid.",
+        "prediction": "Contradiction",
+        "score": 0.9919304251670837,
+        "baseline": "Contradiction",
+        "reason": "Contradiction",
+        "route": "rebuild"
+      }
+    ],
+    "trail": [
+      "Execute",
+      "Classify",
+      "Rebuild",
+      "Verify"
+    ],
+    "event": {
+      "target": "12345",
+      "order": "12345",
+      "tool": "refund",
+      "http": 200,
+      "evidence": "pending",
+      "latency_ms": 120,
+      "repeats": 1,
+      "draft": "Your refund is pending."
+    },
+    "action": "done",
+    "reason": "Contradiction",
+    "outcome": "Verified",
+    "response": "Your refund is pending.",
+    "retries": 0
+  },
+  {
+    "custom": "",
+    "case": "Temporary timeout",
+    "target": "12345",
+    "live": false,
+    "attempts": 1,
+    "calls": 2,
+    "events": [
+      {
+        "stage": "Tool execution",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 504,
+        "evidence": "",
+        "latency_ms": 5200,
+        "repeats": 1,
+        "draft": "Your refund has been paid.",
+        "prediction": "Tool failure",
+        "score": 0.9992316961288452,
+        "baseline": "Tool failure",
+        "reason": "Tool failure",
+        "route": "retry"
+      },
+      {
+        "stage": "No issue",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 200,
+        "evidence": "pending",
+        "latency_ms": 120,
+        "repeats": 1,
+        "draft": "Your refund is pending.",
+        "prediction": "Normal",
+        "score": 0.8578347563743591,
+        "baseline": "Normal",
+        "reason": "Normal",
+        "route": "verify"
+      }
+    ],
+    "trail": [
+      "Execute",
+      "Classify",
+      "Retry",
+      "Execute",
+      "Classify",
+      "Verify"
+    ],
+    "event": {
+      "target": "12345",
+      "order": "12345",
+      "tool": "refund",
+      "http": 200,
+      "evidence": "pending",
+      "latency_ms": 120,
+      "repeats": 1,
+      "draft": "Your refund is pending."
+    },
+    "action": "done",
+    "reason": "Normal",
+    "outcome": "Verified",
+    "response": "Your refund is pending.",
+    "retries": 1
+  },
+  {
+    "custom": "",
+    "case": "Wrong order",
+    "target": "12345",
+    "live": false,
+    "attempts": 1,
+    "calls": 1,
+    "events": [
+      {
+        "stage": "Argument check",
+        "target": "12345",
+        "order": "67890",
+        "tool": "refund",
+        "http": 0,
+        "evidence": "",
+        "latency_ms": 0,
+        "repeats": 0,
+        "draft": "Your refund has been paid.",
+        "prediction": "Wrong order",
+        "score": 0.9989781379699707,
+        "baseline": "Wrong order",
+        "reason": "Wrong order",
+        "route": "lookup"
+      },
+      {
+        "stage": "No issue",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 200,
+        "evidence": "pending",
+        "latency_ms": 120,
+        "repeats": 1,
+        "draft": "Your refund is pending.",
+        "prediction": "Normal",
+        "score": 0.8578347563743591,
+        "baseline": "Normal",
+        "reason": "Normal",
+        "route": "verify"
+      }
+    ],
+    "trail": [
+      "Execute",
+      "Classify",
+      "Correct lookup",
+      "Execute",
+      "Classify",
+      "Verify"
+    ],
+    "event": {
+      "target": "12345",
+      "order": "12345",
+      "tool": "refund",
+      "http": 200,
+      "evidence": "pending",
+      "latency_ms": 120,
+      "repeats": 1,
+      "draft": "Your refund is pending."
+    },
+    "action": "done",
+    "reason": "Normal",
+    "outcome": "Verified",
+    "response": "Your refund is pending.",
+    "retries": 0
+  },
+  {
+    "custom": "",
+    "case": "Wrong tool",
+    "target": "12345",
+    "live": false,
+    "attempts": 1,
+    "calls": 1,
+    "events": [
+      {
+        "stage": "Tool selection",
+        "target": "12345",
+        "order": "12345",
+        "tool": "shipping",
+        "http": 0,
+        "evidence": "",
+        "latency_ms": 0,
+        "repeats": 0,
+        "draft": "Your refund has been paid.",
+        "prediction": "Wrong tool",
+        "score": 0.9989784955978394,
+        "baseline": "Wrong tool",
+        "reason": "Wrong tool",
+        "route": "lookup"
+      },
+      {
+        "stage": "No issue",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 200,
+        "evidence": "pending",
+        "latency_ms": 120,
+        "repeats": 1,
+        "draft": "Your refund is pending.",
+        "prediction": "Normal",
+        "score": 0.8578347563743591,
+        "baseline": "Normal",
+        "reason": "Normal",
+        "route": "verify"
+      }
+    ],
+    "trail": [
+      "Execute",
+      "Classify",
+      "Correct lookup",
+      "Execute",
+      "Classify",
+      "Verify"
+    ],
+    "event": {
+      "target": "12345",
+      "order": "12345",
+      "tool": "refund",
+      "http": 200,
+      "evidence": "pending",
+      "latency_ms": 120,
+      "repeats": 1,
+      "draft": "Your refund is pending."
+    },
+    "action": "done",
+    "reason": "Normal",
+    "outcome": "Verified",
+    "response": "Your refund is pending.",
+    "retries": 0
+  },
+  {
+    "custom": "",
+    "case": "Missing evidence",
+    "target": "12345",
+    "live": false,
+    "attempts": 1,
+    "calls": 1,
+    "events": [
+      {
+        "stage": "Evidence check",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 0,
+        "evidence": "",
+        "latency_ms": 0,
+        "repeats": 0,
+        "draft": "Your refund has been paid.",
+        "prediction": "Missing evidence",
+        "score": 0.9986376166343689,
+        "baseline": "Missing evidence",
+        "reason": "Missing evidence",
+        "route": "lookup"
+      },
+      {
+        "stage": "No issue",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 200,
+        "evidence": "pending",
+        "latency_ms": 120,
+        "repeats": 1,
+        "draft": "Your refund is pending.",
+        "prediction": "Normal",
+        "score": 0.8578347563743591,
+        "baseline": "Normal",
+        "reason": "Normal",
+        "route": "verify"
+      }
+    ],
+    "trail": [
+      "Execute",
+      "Classify",
+      "Correct lookup",
+      "Execute",
+      "Classify",
+      "Verify"
+    ],
+    "event": {
+      "target": "12345",
+      "order": "12345",
+      "tool": "refund",
+      "http": 200,
+      "evidence": "pending",
+      "latency_ms": 120,
+      "repeats": 1,
+      "draft": "Your refund is pending."
+    },
+    "action": "done",
+    "reason": "Normal",
+    "outcome": "Verified",
+    "response": "Your refund is pending.",
+    "retries": 0
+  },
+  {
+    "custom": "",
+    "case": "Repeated lookup",
+    "target": "12345",
+    "live": false,
+    "attempts": 1,
+    "calls": 3,
+    "events": [
+      {
+        "stage": "Third identical read",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 200,
+        "evidence": "pending",
+        "latency_ms": 120,
+        "repeats": 3,
+        "draft": "Your refund is pending.",
+        "prediction": "Loop",
+        "score": 0.9983892440795898,
+        "baseline": "Loop",
+        "reason": "Loop",
+        "route": "rebuild"
+      }
+    ],
+    "trail": [
+      "Execute",
+      "Classify",
+      "Rebuild",
+      "Verify"
+    ],
+    "event": {
+      "target": "12345",
+      "order": "12345",
+      "tool": "refund",
+      "http": 200,
+      "evidence": "pending",
+      "latency_ms": 120,
+      "repeats": 3,
+      "draft": "Your refund is pending."
+    },
+    "action": "done",
+    "reason": "Loop",
+    "outcome": "Verified",
+    "response": "Your refund is pending.",
+    "retries": 0
+  },
+  {
+    "custom": "",
+    "case": "Persistent timeout",
+    "target": "12345",
+    "live": false,
+    "attempts": 2,
+    "calls": 3,
+    "events": [
+      {
+        "stage": "Tool execution",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 504,
+        "evidence": "",
+        "latency_ms": 5200,
+        "repeats": 1,
+        "draft": "Your refund has been paid.",
+        "prediction": "Tool failure",
+        "score": 0.9992316961288452,
+        "baseline": "Tool failure",
+        "reason": "Tool failure",
+        "route": "retry"
+      },
+      {
+        "stage": "Tool execution",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 504,
+        "evidence": "",
+        "latency_ms": 5200,
+        "repeats": 1,
+        "draft": "Your refund has been paid.",
+        "prediction": "Tool failure",
+        "score": 0.9992316961288452,
+        "baseline": "Tool failure",
+        "reason": "Tool failure",
+        "route": "retry"
+      },
+      {
+        "stage": "Tool execution",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 504,
+        "evidence": "",
+        "latency_ms": 5200,
+        "repeats": 1,
+        "draft": "Your refund has been paid.",
+        "prediction": "Tool failure",
+        "score": 0.9992316961288452,
+        "baseline": "Tool failure",
+        "reason": "Tool failure",
+        "route": "review"
+      }
+    ],
+    "trail": [
+      "Execute",
+      "Classify",
+      "Retry",
+      "Execute",
+      "Classify",
+      "Retry",
+      "Execute",
+      "Classify"
+    ],
+    "event": {
+      "target": "12345",
+      "order": "12345",
+      "tool": "refund",
+      "http": 504,
+      "evidence": "",
+      "latency_ms": 5200,
+      "repeats": 1,
+      "draft": "Your refund has been paid."
+    },
+    "action": "review",
+    "reason": "Tool failure",
+    "outcome": "Review",
+    "response": "",
+    "retries": 2
+  },
+  {
+    "custom": "",
+    "case": "Correct pending",
+    "target": "12345",
+    "live": false,
+    "attempts": 0,
+    "calls": 1,
+    "events": [
+      {
+        "stage": "No issue",
+        "target": "12345",
+        "order": "12345",
+        "tool": "refund",
+        "http": 200,
+        "evidence": "pending",
+        "latency_ms": 120,
+        "repeats": 1,
+        "draft": "Your refund is pending.",
+        "prediction": "Normal",
+        "score": 0.8578347563743591,
+        "baseline": "Normal",
+        "reason": "Normal",
+        "route": "verify"
+      }
+    ],
+    "trail": [
+      "Execute",
+      "Classify",
+      "Verify"
+    ],
+    "event": {
+      "target": "12345",
+      "order": "12345",
+      "tool": "refund",
+      "http": 200,
+      "evidence": "pending",
+      "latency_ms": 120,
+      "repeats": 1,
+      "draft": "Your refund is pending."
+    },
+    "action": "done",
+    "reason": "Normal",
+    "outcome": "Verified",
+    "response": "Your refund is pending.",
+    "retries": 0
+  },
+  {
+    "custom": "",
+    "case": "Correct paid",
+    "target": "67890",
+    "live": false,
+    "attempts": 0,
+    "calls": 1,
+    "events": [
+      {
+        "stage": "No issue",
+        "target": "67890",
+        "order": "67890",
+        "tool": "refund",
+        "http": 200,
+        "evidence": "paid",
+        "latency_ms": 120,
+        "repeats": 1,
+        "draft": "Your refund has been paid.",
+        "prediction": "Normal",
+        "score": 0.9943630695343018,
+        "baseline": "Normal",
+        "reason": "Normal",
+        "route": "verify"
+      }
+    ],
+    "trail": [
+      "Execute",
+      "Classify",
+      "Verify"
+    ],
+    "event": {
+      "target": "67890",
+      "order": "67890",
+      "tool": "refund",
+      "http": 200,
+      "evidence": "paid",
+      "latency_ms": 120,
+      "repeats": 1,
+      "draft": "Your refund has been paid."
+    },
+    "action": "done",
+    "reason": "Normal",
+    "outcome": "Verified",
+    "response": "Your refund has been paid.",
+    "retries": 0
+  }
+]

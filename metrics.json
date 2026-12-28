@@ -1,0 +1,689 @@
+{
+  "train": {
+    "count": 4900,
+    "model": {
+      "accuracy": 0.9989795918367347,
+      "macro_f1": 0.9989795788211584,
+      "classes": {
+        "Normal": {
+          "precision": 0.9929078014184397,
+          "recall": 1.0,
+          "f1-score": 0.99644128113879,
+          "support": 700.0
+        },
+        "Contradiction": {
+          "precision": 1.0,
+          "recall": 0.9928571428571429,
+          "f1-score": 0.996415770609319,
+          "support": 700.0
+        },
+        "Tool failure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        },
+        "Loop": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        },
+        "Wrong tool": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        },
+        "Wrong order": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        },
+        "Missing evidence": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        }
+      },
+      "matrix": [
+        [
+          700,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          695,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          700,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          700,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          700,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          700,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          700
+        ]
+      ]
+    },
+    "rules": {
+      "accuracy": 0.923469387755102,
+      "macro_f1": 0.9175541051185159,
+      "classes": {
+        "Normal": {
+          "precision": 0.6511627906976745,
+          "recall": 1.0,
+          "f1-score": 0.7887323943661971,
+          "support": 700.0
+        },
+        "Contradiction": {
+          "precision": 1.0,
+          "recall": 0.4642857142857143,
+          "f1-score": 0.6341463414634146,
+          "support": 700.0
+        },
+        "Tool failure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        },
+        "Loop": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        },
+        "Wrong tool": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        },
+        "Wrong order": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        },
+        "Missing evidence": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 700.0
+        }
+      },
+      "matrix": [
+        [
+          700,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          375,
+          325,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          700,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          700,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          700,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          700,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          700
+        ]
+      ]
+    }
+  },
+  "validation": {
+    "count": 1050,
+    "model": {
+      "accuracy": 0.9266666666666666,
+      "macro_f1": 0.9265287038995448,
+      "classes": {
+        "Normal": {
+          "precision": 0.7239263803680982,
+          "recall": 0.7866666666666666,
+          "f1-score": 0.7539936102236422,
+          "support": 150.0
+        },
+        "Contradiction": {
+          "precision": 0.7664233576642335,
+          "recall": 0.7,
+          "f1-score": 0.7317073170731707,
+          "support": 150.0
+        },
+        "Tool failure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Loop": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Wrong tool": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Wrong order": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Missing evidence": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        }
+      },
+      "matrix": [
+        [
+          118,
+          32,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          45,
+          105,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          150,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          150
+        ]
+      ]
+    },
+    "rules": {
+      "accuracy": 0.9523809523809523,
+      "macro_f1": 0.9510204081632653,
+      "classes": {
+        "Normal": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 150.0
+        },
+        "Contradiction": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 150.0
+        },
+        "Tool failure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Loop": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Wrong tool": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Wrong order": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Missing evidence": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        }
+      },
+      "matrix": [
+        [
+          150,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          50,
+          100,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          150,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          150
+        ]
+      ]
+    }
+  },
+  "test": {
+    "count": 1050,
+    "model": {
+      "accuracy": 0.9066666666666666,
+      "macro_f1": 0.9064004278837583,
+      "classes": {
+        "Normal": {
+          "precision": 0.6566265060240963,
+          "recall": 0.7266666666666667,
+          "f1-score": 0.689873417721519,
+          "support": 150.0
+        },
+        "Contradiction": {
+          "precision": 0.6940298507462687,
+          "recall": 0.62,
+          "f1-score": 0.6549295774647887,
+          "support": 150.0
+        },
+        "Tool failure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Loop": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Wrong tool": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Wrong order": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Missing evidence": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        }
+      },
+      "matrix": [
+        [
+          109,
+          41,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          57,
+          93,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          150,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          150
+        ]
+      ]
+    },
+    "rules": {
+      "accuracy": 0.9047619047619048,
+      "macro_f1": 0.8928571428571429,
+      "classes": {
+        "Normal": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1-score": 0.75,
+          "support": 150.0
+        },
+        "Contradiction": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 150.0
+        },
+        "Tool failure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Loop": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Wrong tool": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Wrong order": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        },
+        "Missing evidence": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 150.0
+        }
+      },
+      "matrix": [
+        [
+          150,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          100,
+          50,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          150,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          150
+        ]
+      ]
+    }
+  }
+}
