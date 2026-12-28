@@ -1,12 +1,17 @@
-# TraceCheck | Agent failure detection and recovery
+# AgentSentinel | Agent failure detection and recovery
 
-A read-only refund simulator with a seven-class XGBoost detector, local MiniLM embeddings, a checkpointed LangGraph workflow and a Streamlit dashboard. All orders are fictional. No live payment system is connected.
+A refund simulator with a seven-class XGBoost detector, local MiniLM embeddings, a checkpointed LangGraph workflow and a Streamlit dashboard. All orders are fictional.
+
+## Architecture
+
+AgentSentinel is an AI agent monitoring and autonomous recovery system that uses LangGraph, MiniLM and XGBoost to detect execution failures, identify inconsistencies and trigger targeted recovery strategies. It verifies corrected responses and escalates unresolved cases for human intervention, improving the reliability of AI-driven workflows.
+
+<img width="1756" height="2296" alt="image" src="https://github.com/user-attachments/assets/6bc1a4ba-9323-4307-9adb-746e25c03f9a" />
+
 
 ## Start on a Mac
 
-Use Python 3.12. The pinned ONNX Runtime wheel for macOS targets Apple Silicon on macOS 14 or newer. If XGBoost reports missing libomp, run `brew install libomp`. For Linux x86-64 use the same Python commands. Tested on Linux with Python 3.12.
-
-Extract the ZIP, open the folder in Terminal and run these commands.
+Run these commands to get started:
 
 ```bash
 python3.12 -m venv .venv
